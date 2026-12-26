@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 233｜Tufted Yarn Wall Hanging: reduces a photo's subject to a few rounded, slightly naive tufted textile pieces — thick loop-pile yarn, soft raised relief, imperfect edges, small handmade inconsistencies and a little embroidery-like detail — scattered small, sparse and asymmetrical on a clean, flat, very pale solid background matched to the photo's colour temperature (warm white, cream, mist white, pale pink or pale blue) with no walls, furniture or room, in bright clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), lots of negative space and a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-233 or asks for tufted rug, loop-pile yarn or textile wall-art pieces from a photo.",
-  "short_description": "簇绒纤维壁饰：把照片重做成几块散落在浅色纯底上的圈绒纱线壁饰",
+  "short_description": "彩线小浮雕·手工簇绒·墙面挂毯：把照片重做成几块散落在浅色纯底上的圈绒纱线壁饰",
   "zh-CN": {
-    "name": "簇绒纤维壁饰",
+    "name": "彩线小浮雕·手工簇绒·墙面挂毯",
+    "old_name": "簇绒纤维壁饰",
+    "open": "玻璃走廊和夜空里的银河，只留几块做成鼓囊囊的毛线，浮在奶白底上，像绒线贴。",
+    "points": [
+      {
+        "title": "银河从树尖冒出来",
+        "text": "银河星空那张，蓝紫夹着暖黄的毛线团正从松树尖往外冒。毛线底端贴着树顶，深蓝夜空换成浅白底。遥远的星河看着就成了树尖吐出的烟云。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "树枝省了，斜坡还在",
+        "text": "三只鹦鹉那张，粗毛线绕出毛茸茸的边，爪子都鼓成小团。树枝和绿叶省掉了，鸟悬在白底上。可它们仍按原来的高低错开，斜坡反倒显出来了。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "提示词里的「圈绒纱线」管的是毛线拱起的颗粒感，自带浅浮雕。把它和「边缘不规整」搭着用，底色保持纯浅，毛线厚度就出来了。",
+    "trick_prompt": "极浅纯色底，主体简化为手工簇绒图案，厚实圈绒纱线带浅浮雕与不规整边缘；取原图明快颜色，稀疏排布，大片留白。",
+    "when": "宠物、静物或房间一角都能用。穿卫衣的小狗、满屏咖啡豆，甚至深蓝夜空都行。",
     "tagline": "把照片重做成几小块亮色圈绒纱线壁饰，散落在浅色纯底上。",
     "look": "照片主体被压成少量圆润、略稚拙的簇绒纤维图像：厚实的圈绒纱线、柔软的浮雕起伏、不太规整的边缘、手工的小误差，偶尔加一点刺绣式细节。这些小块稀疏、不对称地散在一片干净平整的极浅纯色底上，底色按照片色温在暖白、奶油白、雾灰白、浅粉白或浅蓝白之间选，不出现墙面、家具或房间。颜色取照片里最明亮的部分并提纯，如天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉。大量负空间，边角放几处小而轻的字。",
     "traits": ["簇绒", "圈绒纱线", "浅色纯底", "明快取色", "小尺度", "大量留白"],
