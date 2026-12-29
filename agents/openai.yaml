@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 233"
   short_description: "彩线小浮雕·手工簇绒·墙面挂毯：把照片重做成几块散落在浅色纯底上的圈绒纱线壁饰"
-  default_prompt: "Use $xxd-panel-233 to turn my photo into Tufted Yarn Wall Hanging artwork."
+  default_prompt: "Use $xxd-panel-233 to turn my photo into Coloured Yarn Relief artwork."

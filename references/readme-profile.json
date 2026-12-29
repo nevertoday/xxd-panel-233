@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 233｜Tufted Yarn Wall Hanging: reduces a photo's subject to a few rounded, slightly naive tufted textile pieces — thick loop-pile yarn, soft raised relief, imperfect edges, small handmade inconsistencies and a little embroidery-like detail — scattered small, sparse and asymmetrical on a clean, flat, very pale solid background matched to the photo's colour temperature (warm white, cream, mist white, pale pink or pale blue) with no walls, furniture or room, in bright clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), lots of negative space and a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-233 or asks for tufted rug, loop-pile yarn or textile wall-art pieces from a photo.",
+  "skill_description": "XXD Panel 233｜Coloured Yarn Relief · Hand-Tufted · Wall Tapestry: reduces a photo's subject to a few rounded, slightly naive tufted textile pieces — thick loop-pile yarn, soft raised relief, imperfect edges, small handmade inconsistencies and a little embroidery-like detail — scattered small, sparse and asymmetrical on a clean, flat, very pale solid background matched to the photo's colour temperature (warm white, cream, mist white, pale pink or pale blue) with no walls, furniture or room, in bright clean colours lifted from the photo (sky blue, lake teal, fresh green, warm yellow, coral, peach), lots of negative space and a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-233 or asks for tufted rug, loop-pile yarn or textile wall-art pieces from a photo. Formerly Tufted Yarn Wall Hanging.",
   "short_description": "彩线小浮雕·手工簇绒·墙面挂毯：把照片重做成几块散落在浅色纯底上的圈绒纱线壁饰",
   "zh-CN": {
     "name": "彩线小浮雕·手工簇绒·墙面挂毯",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Tufted Yarn Wall Hanging",
+    "name": "Coloured Yarn Relief · Hand-Tufted · Wall Tapestry",
+    "old_name": "Tufted Yarn Wall Hanging",
+    "open": "A glass corridor and a galaxy in the night sky, reduced to a few plump yarn shapes against a milky-white ground, like patches of tufted yarn.",
+    "points": [
+      {
+        "title": "The Milky Way rises from the treetop",
+        "text": "In the Milky Way image, blue and purple yarn, touched with warm yellow, seems to billow out from the tip of a pine tree. The yarn meets the treetop at its base, and the deep-blue night sky is replaced by a pale ground. The distant galaxy now looks like a cloud of mist rising from the treetop.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "The branches are gone, the slope remains",
+        "text": "In the image of the three parrots, thick yarn curls into fuzzy edges, and even their feet puff up into little tufts. The branches and green leaves are gone, leaving the birds suspended against a white ground. Yet they keep the same staggered heights as in the original, making the slope stand out.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "In the prompt, “loop-pile yarn texture” controls the yarn's raised, nubby surface, giving it a shallow relief. Pair it with “imperfect edges” and keep the ground a clean, pale colour to bring out the yarn's thickness.",
+    "trick_prompt": "Very pale solid-colour ground, subject simplified into a hand-tufted design, thick loop-pile yarn with shallow relief and imperfect edges; draw on the bright colours of the original photo, arrange sparsely, leave generous negative space.",
+    "when": "Works for pets, still lifes, or a corner of a room. Try a dog in a sweatshirt, coffee beans filling the frame, or even a deep-blue night sky.",
     "tagline": "Remakes a photo as a few small, bright loop-pile yarn wall pieces scattered on a pale plain background.",
     "look": "Your subject is reduced to a few rounded, slightly naive tufted textile pieces: thick loop-pile yarn, soft raised relief, irregular edges and small handmade inconsistencies, sometimes with a little embroidery-like detail. They are scattered sparsely and asymmetrically on a clean, flat, very pale solid background chosen from the photo's colour temperature, such as warm white, cream, misty grey-white, pale pink or pale blue, with no wall, furniture or room. Colours are the brightest ones in the photo made cleaner, such as sky blue, lake teal, fresh green, warm yellow, coral and peach. There is plenty of negative space, with a few small, light words at the edges.",
     "traits": ["Tufting", "Loop-pile yarn", "Pale plain background", "Bright colour", "Small scale", "Lots of white space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "タフティングの繊維壁飾り",
-    "tagline": "写真を、淡い無地の地に散らした明るいループパイルの小さな壁飾り数点に作り直します。",
+    "name": "色糸のミニレリーフ・手仕事のタフティング・タペストリー",
+    "old_name": "タフティングの繊維壁飾り",
+    "open": "ガラスの回廊と夜空の銀河から、ふっくらした毛糸のかたまりをいくつか残し、生成り色の背景に浮かべます。まるで毛糸を貼りつけたようです。",
+    "points": [
+      {
+        "title": "銀河が木の先から湧き出す",
+        "text": "銀河の絵では、青紫に暖かな黄色が混じった毛糸のかたまりが、松のてっぺんから湧き出しています。毛糸の下端は木のてっぺんに寄り添い、濃い青の夜空は淡い白の背景に変わっています。遠い星の川が、木の先から吐き出された煙のように見えます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "枝を省いて、斜面を残す",
+        "text": "3羽のオウムの絵では、太い毛糸がふわふわした縁を形づくり、足先まで小さなかたまりのように盛り上がっています。枝と緑の葉は省かれ、鳥たちは白い背景に浮かんでいます。それでも元の並びの高低差は残っているので、かえって斜面が見えてきます。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "プロンプトの「ループパイル糸」は、毛糸が盛り上がった粒のような質感をつくり、自然な浅いレリーフになります。「不ぞろいな縁」と組み合わせ、背景をすっきり淡い色にすると、毛糸の厚みが際立ちます。",
+    "trick_prompt": "ごく淡い単色の背景、主役は手仕事のタフティング模様に簡略化、厚みのあるループパイル糸で浅いレリーフと不ぞろいな縁、元の写真の明るい色を取り入れ、まばらに配置し、広い余白。",
+    "when": "ペットや静物、部屋の片隅にも使えます。パーカーを着た犬、画面いっぱいのコーヒー豆、深い青の夜空にも合います。",
+    "tagline": "写真を、明るい色のループパイル糸を使った小さな壁掛け作品数点に作り直し、淡い無地の背景に散らします。",
     "look": "主役を、丸く少し素朴なタフティングの繊維の図像数点にまとめます。厚いループパイルの糸、柔らかな盛り上がり、整いきらない縁、手仕事の小さな誤差があり、ときどき刺繍のような細部が少し入ります。それらはまばらに非対称に、きれいで平らなごく淡い無地の地に散らされます。地の色は写真の色温度に合わせて暖かな白、クリーム、霧のような灰白、淡いピンク、淡い青などから選ばれ、壁、家具、部屋は出てきません。色は写真でいちばん明るい色を澄ませた空色、湖の青緑、若草色、暖かい黄、コーラル、ピーチなど。余白はたっぷりで、隅に小さく軽い文字が少し入ります。",
-    "traits": ["タフティング", "ループパイルの糸", "淡い無地の地", "明るい色", "小さなスケール", "たっぷりの余白"],
+    "traits": ["タフティング", "ループパイル糸", "淡い無地の背景", "明るい色", "小さなスケール", "たっぷりの余白"],
     "good": [
       "輪郭がシンプルで色の明るい主役：花、鳥、太陽、犬",
       "いくつかの小さな物に分けられる場面：海辺の船と波、果物の盛り皿、窓辺の鉢植え",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "터프팅 섬유 벽장식",
-    "tagline": "사진을 옅은 단색 바탕 위에 흩어진 밝은 루프 파일 실 벽장식 몇 점으로 다시 만듭니다.",
+    "name": "색실 소형 부조 · 핸드 터프팅 · 벽걸이 태피스트리",
+    "old_name": "터프팅 섬유 벽장식",
+    "open": "유리 복도와 밤하늘의 은하수에서 몇 군데만 도톰한 털실 덩어리로 남겨 우윳빛 바탕 위에 띄웠어요. 털실로 만든 패치처럼 보여요.",
+    "points": [
+      {
+        "title": "나무 꼭대기에서 솟는 은하수",
+        "text": "은하수 밤하늘 그림에는 파란색과 보라색 사이사이에 따뜻한 노란색이 섞인 털실 덩어리가 소나무 꼭대기에서 솟아나요. 털실의 밑부분은 나무 꼭대기에 닿아 있고, 짙은 파란 밤하늘은 옅은 바탕으로 바뀌었어요. 멀리 있는 은하수가 나무 꼭대기에서 뿜어져 나온 연기구름처럼 보여요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "생략한 나뭇가지, 드러난 비탈",
+        "text": "세 마리 앵무새 그림에서는 굵은 털실이 포슬포슬한 가장자리를 만들고, 발도 작은 덩어리처럼 도톰해요. 나뭇가지와 초록 잎은 생략하고 새들을 흰 바탕 위에 띄웠어요. 그래도 새들은 원래처럼 높낮이가 어긋나게 놓여 있어 비탈이 오히려 또렷하게 드러나요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "프롬프트의 '루프 파일 원사'는 털실이 도톰하게 솟은 알갱이 질감을 만들고 은은한 부조감도 더해요. 여기에 '불규칙한 가장자리'를 함께 쓰고 바탕색을 깨끗하고 옅게 두면 털실의 두께가 살아나요.",
+    "trick_prompt": "아주 옅은 단색 바탕, 주인공을 핸드 터프팅 패턴으로 단순화, 도톰한 루프 파일 원사에 은은한 부조감과 불규칙한 가장자리, 원본 사진에서 밝고 경쾌한 색을 뽑아 살리고, 듬성듬성 배치하며 넓은 여백.",
+    "when": "반려동물이나 정물, 방 한쪽 구석에도 쓸 수 있어요. 후드티를 입은 강아지, 화면 가득한 커피콩, 짙은 파란 밤하늘에도 잘 어울려요.",
+    "tagline": "사진을 밝은 색의 루프 파일 원사로 만든 작은 벽걸이 몇 점으로 다시 만들어 옅은 단색 바탕에 흩어 놓아요.",
     "look": "주인공을 둥글고 조금 서툰 터프팅 섬유 이미지 몇 점으로 줄입니다. 두툼한 루프 파일 실, 부드러운 부조감, 고르지 않은 가장자리, 손으로 만든 작은 오차가 있고, 가끔 자수 같은 세부가 조금 들어갑니다. 이 조각들은 깨끗하고 평평한 아주 옅은 단색 바탕 위에 드문드문, 비대칭으로 흩어집니다. 바탕색은 사진의 색온도에 맞춰 따뜻한 흰색, 크림색, 안개 낀 회백색, 연분홍, 연하늘 등에서 고르며, 벽, 가구, 방은 나오지 않습니다. 색은 사진에서 가장 밝은 색을 맑게 다듬은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 산호색, 복숭아색 등입니다. 여백은 넉넉하고 모서리에 작고 가벼운 글자가 조금 들어갑니다.",
-    "traits": ["터프팅", "루프 파일 실", "옅은 단색 바탕", "밝은 색", "작은 크기", "넉넉한 여백"],
+    "traits": ["터프팅", "루프 파일 원사", "옅은 단색 바탕", "밝은 색감", "작은 크기", "넓은 여백"],
     "good": [
       "윤곽이 단순하고 색이 밝은 주인공: 꽃, 새, 해, 강아지",
       "작은 사물 몇 개로 나눌 수 있는 장면: 바닷가의 배와 파도, 과일 접시, 창가 화분",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "معلّقة جدارية من الغزل المعقود",
-    "tagline": "يعيد صنع الصورة بضع قطع جدارية صغيرة زاهية من الغزل المعقود الحلقي، متناثرة على خلفية سادة فاتحة.",
+    "name": "خيوط ملوّنة بارزة · تافتينغ يدوي · نسيج جداري معلّق",
+    "old_name": "معلّقة جدارية من الغزل المعقود",
+    "open": "من ممر زجاجي ومجرة في سماء الليل، لم يبقَ سوى بضع كتل منتفخة من الخيوط فوق خلفية بلون أبيض كريمي، كأنها رقع صوفية.",
+    "points": [
+      {
+        "title": "المجرة تخرج من قمة الشجرة",
+        "text": "في صورة المجرة والسماء المرصعة بالنجوم، تبرز من قمة شجرة الصنوبر كتل من الخيوط الزرقاء والبنفسجية تتخللها لمسات صفراء دافئة. يلامس أسفل الخيوط قمة الشجرة، وتحل خلفية بيضاء فاتحة محل سماء الليل الزرقاء الداكنة. تبدو المجرة البعيدة كأنها سحابة دخان تتصاعد من قمة الشجرة.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "غابت الأغصان وبقي المنحدر",
+        "text": "في صورة الببغاوات الثلاثة، تلتف الخيوط السميكة لتشكّل حوافاً وبرية منفوشة، وتبدو أقدامها كتلاً صغيرة منتفخة. حُذفت الأغصان والأوراق الخضراء، وبقيت الطيور معلّقة على خلفية بيضاء. ومع أنها ما زالت متباعدة على ارتفاعات مختلفة كما كانت، صار المنحدر أوضح.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "تصف عبارة «خيوط ذات وبر حلقي» في الموجّه ملمس الخيوط ذي الحلقات البارزة، وتمنحها بروزاً خفيفاً. وعند جمعها مع «حواف غير منتظمة» وإبقاء الخلفية فاتحة وموحّدة، يظهر سُمك الخيوط بوضوح.",
+    "trick_prompt": "خلفية موحّدة بلون شديد الفتوح، والعنصر الرئيسي مبسّط إلى نقش تافتينغ يدوي من خيوط سميكة ذات وبر حلقي، ببروز خفيف وحواف غير منتظمة؛ ألوان زاهية مأخوذة من الصورة الأصلية، وتوزيع متباعد مع مساحات واسعة فارغة.",
+    "when": "يناسب الحيوانات الأليفة، والأشياء الساكنة، أو زاوية من الغرفة. يصلح لكلب يرتدي كنزة رياضية، أو حبوب قهوة تملأ الصورة، وحتى لسماء ليلية زرقاء داكنة.",
+    "tagline": "يحوّل الصورة إلى بضع قطع جدارية صغيرة من خيوط ذات وبر حلقي زاهية، مبعثرة على خلفية فاتحة موحّدة.",
     "look": "يُختزل العنصر الرئيسي إلى بضع قطع نسيجية معقودة مستديرة فيها شيء من العفوية: غزل حلقي سميك، ونتوء ناعم، وحواف غير منتظمة، وتفاوتات صغيرة من صنع اليد، وأحياناً تفصيل صغير يشبه التطريز. تتناثر القطع متباعدة وغير متناظرة على خلفية سادة نظيفة مسطّحة فاتحة جداً، يُختار لونها بحسب حرارة ألوان الصورة، كالأبيض الدافئ أو الكريمي أو الأبيض الرمادي الضبابي أو الوردي الفاتح أو الأزرق الفاتح، دون جدار أو أثاث أو غرفة. الألوان هي أكثر ألوان الصورة إشراقاً بعد تنقيتها، مثل أزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الدافئ والمرجاني والخوخي. الفراغ السلبي واسع، وفي الأطراف كلمات قليلة صغيرة خفيفة.",
-    "traits": ["غزل معقود", "خيوط حلقية", "خلفية سادة فاتحة", "ألوان زاهية", "حجم صغير", "فراغ واسع"],
+    "traits": ["تقنية التافتينغ", "خيوط ذات وبر حلقي", "خلفية فاتحة موحّدة", "ألوان زاهية", "مقياس صغير", "مساحات واسعة فارغة"],
     "good": [
       "عناصر بسيطة الحدود زاهية اللون: زهرة، طائر، شمس، كلب",
       "صور يمكن تقسيمها إلى أشياء صغيرة: قارب وأمواج، طبق فاكهة، نباتات على حافة نافذة",

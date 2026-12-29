@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 233｜Tufted Yarn Wall Hanging
+# XXD Panel 233｜Coloured Yarn Relief · Hand-Tufted · Wall Tapestry
 
 **Remakes a photo as a few small, bright loop-pile yarn wall pieces scattered on a pale plain background.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A glass corridor and a galaxy in the night sky, reduced to a few plump yarn shapes against a milky-white ground, like patches of tufted yarn.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The Milky Way rises from the treetop"><br><strong>The Milky Way rises from the treetop</strong><br>In the Milky Way image, blue and purple yarn, touched with warm yellow, seems to billow out from the tip of a pine tree. The yarn meets the treetop at its base, and the deep-blue night sky is replaced by a pale ground. The distant galaxy now looks like a cloud of mist rising from the treetop.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The branches are gone, the slope remains"><br><strong>The branches are gone, the slope remains</strong><br>In the image of the three parrots, thick yarn curls into fuzzy edges, and even their feet puff up into little tufts. The branches and green leaves are gone, leaving the birds suspended against a white ground. Yet they keep the same staggered heights as in the original, making the slope stand out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “loop-pile yarn texture” controls the yarn's raised, nubby surface, giving it a shallow relief. Pair it with “imperfect edges” and keep the ground a clean, pale colour to bring out the yarn's thickness.
+
+Copy this line:
+
+> Very pale solid-colour ground, subject simplified into a hand-tufted design, thick loop-pile yarn with shallow relief and imperfect edges; draw on the bright colours of the original photo, arrange sparsely, leave generous negative space.
+
+**When to use it:** Works for pets, still lifes, or a corner of a room. Try a dog in a sweatshirt, coffee beans filling the frame, or even a deep-blue night sky.
+
+**Formerly:** Tufted Yarn Wall Hanging<br>**Keywords:** Tufting · Loop-pile yarn · Pale plain background · Bright colour · Small scale · Lots of white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 233 prompt.
 
-- **What it looks like:** Your subject is reduced to a few rounded, slightly naive tufted textile pieces: thick loop-pile yarn, soft raised relief, irregular edges and small handmade inconsistencies, sometimes with a little embroidery-like detail. They are scattered sparsely and asymmetrically on a clean, flat, very pale solid background chosen from the photo's colour temperature, such as warm white, cream, misty grey-white, pale pink or pale blue, with no wall, furniture or room. Colours are the brightest ones in the photo made cleaner, such as sky blue, lake teal, fresh green, warm yellow, coral and peach. There is plenty of negative space, with a few small, light words at the edges.
-- **Keywords:** Tufting · Loop-pile yarn · Pale plain background · Bright colour · Small scale · Lots of white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
